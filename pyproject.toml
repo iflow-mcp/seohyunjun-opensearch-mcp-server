@@ -1,5 +1,5 @@
 [project]
-name = "opensearch-mcp-server"
+name = "iflow-mcp_seohyunjun_opensearch-mcp-server"
 version = "1.0.0"
 description = "MCP Server for interacting with OpenSearch"
 readme = "README.md"
@@ -15,7 +15,7 @@ dependencies = [
 file = "LICENSE"
 
 [project.scripts]
-opensearch-mcp-server = "opensearch_mcp_server:main"
+iflow-mcp-server = "opensearch_mcp_server:main"
 
 [build-system]
 requires = [
